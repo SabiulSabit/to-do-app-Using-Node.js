@@ -16,3 +16,7 @@ Live: [Todo-App](https://todoappsabitthebot.herokuapp.com/)
 * DataBase - Dependency Management
 
 
+
+## Learn more
+
+More Node.js guides and tutorials: [Code to HaveN](https://codetohaven.com/) and the [Code to HaveN YouTube channel](https://www.youtube.com/@codetohaven).
